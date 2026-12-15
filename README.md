@@ -4,6 +4,8 @@
 numeric-tone pinyin, and HSK vocabulary grades; 89,179 Mandarin Tatoeba sentence
 texts with grades and contributor attribution.
 
+Maintained by [DouDou Chinese](https://doudou-chinese.com/), which makes apps and free tools for learning Mandarin.
+
 See [NOTICE.md](NOTICE.md) for credits, modifications, and separate data licenses.
 AISHELL-3 is Apache-2.0; Tatoeba text is CC BY 2.0 FR. No Tatoeba audio is included.
 
